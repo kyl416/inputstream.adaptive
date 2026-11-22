@@ -510,7 +510,7 @@ int CInputStreamAdaptive::GetTime()
 
 bool CInputStreamAdaptive::IsRealTimeStream()
 {
-  return m_session && m_session->IsLive();
+  return false;
 }
 
 #if INPUTSTREAM_VERSION_LEVEL > 1
